@@ -1,0 +1,47 @@
+{
+  "id": 1,
+  "creator": "0x...",
+  "environment": "land",
+  "bodies": [
+    {
+      "colors": [{ "id": "1", "hex": "#" }],
+      "one": [-1, -1, 1],
+      "two": [1, -1, 1],
+      "three": [-1, 1, 1],
+      "four": [1, 1, 1],
+      "five": [1, -1, -1],
+      "six": [1, 1, -1],
+      "seven": [-1, -1, -1],
+      "eight": [-1, 1, -1]
+    },
+    {
+      "colors": [{ "id": "1", "hex": "#" }],
+      "one": [-1, -1, 1],
+      "two": [1, -1, 1],
+      "three": [-1, 1, 1],
+      "four": [1, 1, 1],
+      "five": [1, -1, -1],
+      "six": [1, 1, -1],
+      "seven": [-1, -1, -1],
+      "eight": [-1, 1, -1]
+    }
+  ],
+  "wheels": [
+    {
+      "colors": [{ "id": "1", "hex": "#" }],
+      "axis": "front",
+      "width": 22,
+      "radius": 18,
+      "rotation": [],
+      "position": []
+    },
+    {
+      "colors": [{ "id": "1", "hex": "#" }],
+      "axis": "rear",
+      "width": 22,
+      "radius": 18,
+      "rotation": [],
+      "position": []
+    }
+  ]
+}

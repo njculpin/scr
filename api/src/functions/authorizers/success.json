@@ -1,0 +1,19 @@
+{
+  "principalId": "token",
+  "policyDocument": {
+    "Version": "2012-10-17",
+    "Statement": [
+      {
+        "Action": "execute-api:Invoke",
+        "Effect": "Allow",
+        "Resource": "arn:aws:execute-api:*:*:*/*/GET/*",
+        "Resource": [
+          "arn:aws:execute-api:*:*:*/*/GET/*",
+          "arn:aws:execute-api:*:*:*/*/POST/*",
+          "arn:aws:execute-api:*:*:*/*/PUT/*",
+          "arn:aws:execute-api:*:*:*/*/DELETE/*"
+        ]
+      }
+    ]
+  }
+}

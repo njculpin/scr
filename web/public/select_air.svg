@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="256px" height="256px" viewBox="0 0 256 256" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <!-- Generator: Sketch 51.3 (57544) - http://www.bohemiancoding.com/sketch -->
+    <title>select_air</title>
+    <desc>Created with Sketch.</desc>
+    <defs></defs>
+    <g id="select_air" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <rect fill="#C0DDFF" x="0" y="0" width="256" height="256"></rect>
+        <g id="Group-Copy" transform="translate(183.000000, 106.000000)">
+            <polygon id="Rectangle-6" fill="#D0021B" points="14.2539322 0 24.1218405 0 40 177 0 177"></polygon>
+            <polygon id="Rectangle-6-Copy" fill="#F5A623" points="14.2539322 0 24.1218405 0 25.771273 19.0237433 12.6585478 19.0237433"></polygon>
+        </g>
+        <circle id="Oval-6" fill="#F9F9F9" cx="8.5" cy="27.5" r="34.5"></circle>
+        <circle id="Oval-6-Copy" fill="#F5F5F5" cx="42.5" cy="13.5" r="34.5"></circle>
+        <circle id="Oval-6-Copy-2" fill="#FAFAFA" cx="69.5" cy="34.5" r="27.5"></circle>
+        <circle id="Oval-6-Copy-3" fill="#F5F5F5" cx="36.5" cy="48.5" r="27.5"></circle>
+        <circle id="Oval-6-Copy-7" fill="#F9F9F9" cx="194.5" cy="76.5" r="34.5"></circle>
+        <circle id="Oval-6-Copy-6" fill="#F5F5F5" cx="228.5" cy="62.5" r="34.5"></circle>
+        <circle id="Oval-6-Copy-5" fill="#FAFAFA" cx="255.5" cy="83.5" r="27.5"></circle>
+        <circle id="Oval-6-Copy-4" fill="#F5F5F5" cx="222.5" cy="97.5" r="27.5"></circle>
+        <circle id="Oval-6-Copy-11" fill="#F9F9F9" cx="-4.5" cy="173.5" r="34.5"></circle>
+        <circle id="Oval-6-Copy-10" fill="#F5F5F5" cx="29.5" cy="159.5" r="34.5"></circle>
+        <circle id="Oval-6-Copy-9" fill="#FAFAFA" cx="56.5" cy="180.5" r="27.5"></circle>
+        <circle id="Oval-6-Copy-16" fill="#FAFAFA" cx="69.5" cy="153.5" r="27.5"></circle>
+        <circle id="Oval-6-Copy-8" fill="#F5F5F5" cx="23.5" cy="194.5" r="27.5"></circle>
+        <circle id="Oval-6-Copy-15" fill="#F9F9F9" cx="161.5" cy="243.5" r="34.5"></circle>
+        <circle id="Oval-6-Copy-14" fill="#F5F5F5" cx="195.5" cy="229.5" r="34.5"></circle>
+        <circle id="Oval-6-Copy-13" fill="#FAFAFA" cx="222.5" cy="250.5" r="27.5"></circle>
+        <circle id="Oval-6-Copy-12" fill="#F5F5F5" cx="189.5" cy="264.5" r="27.5"></circle>
+        <g id="Group" transform="translate(37.000000, 106.000000)">
+            <polygon id="Rectangle-6" fill="#D0021B" points="14.2539322 0 24.1218405 0 40 177 0 177"></polygon>
+            <polygon id="Rectangle-6-Copy" fill="#F5A623" points="14.2539322 0 24.1218405 0 25.771273 19.0237433 12.6585478 19.0237433"></polygon>
+        </g>
+    </g>
+</svg>

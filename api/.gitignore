@@ -1,0 +1,23 @@
+# dependencies
+node_modules/
+
+# serverless
+.serverless/
+.build/
+
+# env files
+.env
+.env.local
+.env.*
+
+# misc
+.DS_Store
+
+# debug
+npm-debug.log*
+
+# esbuild
+.esbuild/
+
+# dynamodb local
+.dynamodb/

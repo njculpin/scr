@@ -1,0 +1,16 @@
+{
+  "name": "scr",
+  "private": true,
+  "devDependencies": {
+    "husky": "^9.1.7",
+    "lint-staged": "^16.2.7",
+    "prettier": "^3.8.1"
+  },
+  "lint-staged": {
+    "*.{js,jsx,ts,tsx}": "prettier --write",
+    "*.{css,md}": "prettier --write"
+  },
+  "scripts": {
+    "prepare": "husky"
+  }
+}

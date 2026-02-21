@@ -1,0 +1,19 @@
+{
+  "id": "",
+  "name": "",
+  "width": 30,
+  "height": 30,
+  "items": [
+    {
+      "name": "",
+      "x": 1,
+      "y": 1,
+      "z": 1,
+      "color": "#ffffff",
+      "threeY": 1,
+      "fourY": 1,
+      "sixY": 1,
+      "eightY": 1
+    }
+  ]
+}

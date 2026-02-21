@@ -1,0 +1,10 @@
+node_modules
+.next
+.serverless
+.esbuild
+build
+out
+artifacts
+cache
+package-lock.json
+*.json

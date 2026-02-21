@@ -1,0 +1,15 @@
+{
+  "id": 1,
+  "category": "",
+  "brand": "",
+  "sku": "",
+  "description": "",
+  "name": "",
+  "bodyId": "",
+  "chassisId": "",
+  "engineId": "",
+  "suspensionId": "",
+  "rearWheelId": "",
+  "frontWheelId": "",
+  "upgradeIds": []
+}
